@@ -13,9 +13,13 @@ I'd recommend installing XAMPP ([https://www.apachefriends.org](https://www.apac
 
 After you've successfully completed installing XAMPP ([[XAMPP home screen displays|http://localhost]]), make sure both Apache and MySQL are running.
 
+## Database setup
+
+Database creation text incoming
+
 You'll need to edit [[backend/database.php|https://github.com/jyoko/clean-app/blob/restruct/backend/database.php]] to match your username/password/database, it's 'root/appitizer/clean' in the file.
 
-Database goes HERE
+## You're done!
 
 Clone the entire project into your htdocs or other web-accessable directory and browse to localhost/*local-directory*/worksheet.html to try it out.
 
