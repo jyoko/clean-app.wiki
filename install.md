@@ -17,7 +17,7 @@ After you've successfully completed installing XAMPP ([[XAMPP home screen displa
 
 Import the **clean.sql** file to your chosen database via [[PhpMyAdmin|http://localhost/phpmyadmin/]], it will create the necessary tables and fill in *some* test data.
 
-You'll need to edit [[backend/database.php|https://github.com/jyoko/clean-app/blob/restruct/backend/database.php]] to match your username/password/database, it's 'root/appitizer/clean' in the file.
+You'll need to edit [[backend/database.php|https://github.com/jyoko/clean-app/blob/restruct/backend/database.php]] to match your username/password/database, it's 'root/appitizer/clean' in the file. If you don't change the default configuration root has no password, so change the values to ('root','','*myDatabase*').
 
 ## You're done!
 
