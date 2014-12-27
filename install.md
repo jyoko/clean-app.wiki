@@ -11,9 +11,9 @@ You need the following:
 
 I'd recommend installing XAMPP ([https://www.apachefriends.org](https://www.apachefriends.org)) locally for an easy dev environment.
 
-After you've successfully completed installing XAMPP ([http://localhost](XAMPP home screen displays)), make sure both Apache and MySQL are running.
+After you've successfully completed installing XAMPP ([[XAMPP home screen displays|http://localhost]]), make sure both Apache and MySQL are running.
 
-You'll need to edit [https://github.com/jyoko/clean-app/blob/restruct/backend/database.php](backend/database.php) to match your username/password/database, it's 'root/appitizer/clean' in the file.
+You'll need to edit [[backend/database.php|https://github.com/jyoko/clean-app/blob/restruct/backend/database.php]] to match your username/password/database, it's 'root/appitizer/clean' in the file.
 
 Database goes HERE
 
