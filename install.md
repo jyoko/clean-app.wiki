@@ -15,12 +15,12 @@ After you've successfully completed installing XAMPP ([[XAMPP home screen displa
 
 ## Database setup
 
-Database creation text incoming
+Import the **clean.sql** file to your chosen database via [[PhpMyAdmin|http://localhost/phpmyadmin/]], it will create the necessary tables and fill in *some* test data.
 
 You'll need to edit [[backend/database.php|https://github.com/jyoko/clean-app/blob/restruct/backend/database.php]] to match your username/password/database, it's 'root/appitizer/clean' in the file.
 
 ## You're done!
 
-Clone the entire project into your htdocs or other web-accessable directory and browse to localhost/*local-directory*/worksheet.html to try it out.
+Copy the entire project into your htdocs or other web-accessable directory and browse to localhost/*local-directory*/worksheet.html to try it out.
 
 In a broader sense, appIzer can be applied to any FORM, and the core components will continuously be more usable independent of the dev project.
