@@ -1,3 +1,11 @@
+##Warning: HEAVY REWRITE NOT ONLINE
+
+Found myself spending a lot of time hacking concepts for dynamic updating and rendering into my web framework, decided to quit attacking it piecemeal and change platforms. I'm rewriting appIzer as a complex React component and migrating to a proper Javascript development stack... The PITA factor for how bad these new technologies are documented for a new user is offset by how much less code I actually have to write.
+
+As long as I can keep the hours in this might be a solid project by Jan 20.
+
+Lots of new code, design rules, and documentation coming by this weekend.
+
 Welcome to the wiki. Dumping info here for now:
 
 ###branch structure
